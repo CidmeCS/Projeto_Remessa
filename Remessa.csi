@@ -1,0 +1,7 @@
+[History]
+1=#P0#=mb	#P1#=GetSet_Endereco	#P2#=Project1/frmPrincipal/GetSet_Endereco	#P3#=	#P4#=	#P5#=MembEventProcPrivate	#P6#=20260121184246	#P7#=0	#P8#=38	.
+2=#P0#=mb	#P1#=cmdProcessar_Click	#P2#=Project1/frmPrincipal/cmdProcessar_Click	#P3#=	#P4#=	#P5#=MembEventProcPrivate	#P6#=20260121164417	#P7#=0	#P8#=35	.
+3=#P0#=mb	#P1#=ImportarDadosTemporarios	#P2#=Project1/frmPrincipal/ImportarDadosTemporarios	#P3#=	#P4#=	#P5#=MembMethodPrivate	#P6#=20260121163355	#P7#=0	#P8#=135	.
+4=#P0#=mb	#P1#=ValidarLayout	#P2#=Project1/frmPrincipal/ValidarLayout	#P3#=	#P4#=	#P5#=MembMethodPrivate	#P6#=20260121161311	#P7#=0	#P8#=1	.
+5=#P0#=mb	#P1#=AtualizarBase	#P2#=Project1/frmPrincipal/AtualizarBase	#P3#=	#P4#=	#P5#=MembMethodPrivate	#P6#=20260121155401	#P7#=0	#P8#=1	.
+6=#P0#=mb	#P1#=cmdObterArquivo_Click	#P2#=Project1/frmPrincipal/cmdObterArquivo_Click	#P3#=	#P4#=	#P5#=MembEventProcPrivate	#P6#=20260120223623	#P7#=0	#P8#=15	.
